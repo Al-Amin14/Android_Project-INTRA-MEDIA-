@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intra_media/Utils/utils.dart';
+import 'package:intra_media/Widget_ForGloblaUse/outline_borderss.dart';
 import 'package:intra_media/Widget_ForGloblaUse/text_form_filed.dart';
 import 'package:intra_media/auth_methods/Auth_methods_for_sing_up.dart';
 
@@ -59,36 +60,45 @@ class _SigngUpState extends State<SigngUp> {
                         child: Text(
                       "Sing up now",
                       style:
-                          TextStyle(fontSize: 50, fontWeight: FontWeight.bold),
+                          TextStyle(fontSize: 50,fontFamily: 'Schyler'),
                     )),
                     SizedBox(
                       height: 20,
                     ),
-                    Stack(
+                    Column(
                       children: [
-                        _image==null?CircleAvatar(
-                          radius: 70,
-                          backgroundImage: NetworkImage(
-                              'https://img-cdn.pixlr.com/image-generator/history/65bb506dcb310754719cf81f/ede935de-1138-4f66-8ed7-44bd16efc709/medium.webp'),
-                        ):CircleAvatar(
-                          radius: 70,
-                          backgroundImage: MemoryImage(_image!),
+                        Stack(
+                          children: [
+                            _image == null
+                                ? CircleAvatar(
+                                    radius: 70,
+                                    backgroundImage: NetworkImage(
+                                        'https://i.pinimg.com/736x/2e/dd/02/2edd02160b51797f7adb807a79d96d36.jpg'),
+                                  )
+                                : CircleAvatar(
+                                    radius: 70,
+                                    backgroundImage: MemoryImage(_image!),
+                                  ),
+                            Positioned(
+                                bottom: -1,
+                                left: 100,
+                                right: -15,
+                                top: 80,
+                                child: IconButton(
+                                  onPressed: () {
+                                    selected_image();
+                                  },
+                                  icon: FaIcon(
+                                    Icons.add_a_photo,
+                                    color: Color.fromARGB(255, 0, 0, 0),
+                                    size: 30,
+                                  ),
+                                ))
+                          ],
                         ),
-                        Positioned(
-                            bottom: -1,
-                            left: 100,
-                            right: -15,
-                            top: 80,
-                            child: IconButton(
-                              onPressed: () {
-                                selected_image();
-                              },
-                              icon: FaIcon(
-                                Icons.add_a_photo,
-                                color: Color.fromARGB(255, 0, 0, 0),
-                                size: 30,
-                              ),
-                            ))
+                        Padding(padding: EdgeInsets.all(10),
+                        child: Text('Choose your profile pic',style: TextStyle(fontFamily: 'Schyler',fontSize: 20,),),
+                        )
                       ],
                     ),
                     SizedBox(
@@ -129,12 +139,19 @@ class _SigngUpState extends State<SigngUp> {
                               Padding(
                                   padding: const EdgeInsets.symmetric(
                                       horizontal: 30),
-                                  child: Text_form_fields(
-                                    storingdata: _pass,
-                                    hint_text_provide:
-                                        'Enter you password (1-8 letters)',
-                                    icons_provide: Icon(Icons.password,color: Colors.black,),
-                                  )),
+                                  child: TextFormField(
+                                    obscureText: true,
+                                    style: TextStyle(color: Colors.black,fontFamily: 'Schyler'),
+                                    controller:_pass,
+                                    decoration: InputDecoration(
+                                        hintText: 'Enter your password 1-8 letter',
+                                        hintStyle: TextStyle(
+                                          color: Colors.black,
+                                        ),
+                                        prefixIcon: Icon(Icons.lock,color: Colors.black,),
+                                        focusedBorder: forfocusing(),
+                                        enabledBorder: for_enable_focusing()),
+                                  ),),
                               SizedBox(
                                 height: 30,
                               ),
