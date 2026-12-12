@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:02edeada605349d994714c859a8fb1678cd5d4c91088ad819c9744571535e097
-size 12142
-=======
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -271,4 +266,3 @@ class Alumni_Card_Screen extends StatelessWidget {
     );
   }
 }
->>>>>>> master

@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:e8c45b6d954102f847f125042132d76d9cf46010fad4a6ad596994bf2fc8d7ad
-size 1092
-=======
 // This is a basic Flutter widget test.
 //
 // To perform an interaction with a widget in your test, use the WidgetTester
@@ -33,4 +28,3 @@ void main() {
     expect(find.text('1'), findsOneWidget);
   });
 }
->>>>>>> master

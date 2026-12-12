@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:0eb54bfbbb7fb95aaaec200cbd5a0ff25f78b3f70030e41b158fa577dc293840
-size 2310
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -77,4 +72,3 @@ class _Follow_buttonState extends State<Follow_button> {
     );  
   }
 }
->>>>>>> master

@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:7fb4f295af7209bf98ce831a049f6d226583c5ab4c24b93b7f5c5eec23fcb592
-size 5304
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -131,4 +126,3 @@ class _ChatHomeState extends State<ChatHome> {
     );
   }
 }
->>>>>>> master

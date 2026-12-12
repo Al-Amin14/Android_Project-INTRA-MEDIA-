@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:ec9c52c747e268709fe869017eb6b6047bad95853c479f8212a68890e613dafb
-size 4209
-=======
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
@@ -123,4 +118,3 @@ class Details_View_News extends StatelessWidget {
     );
   }
 }
->>>>>>> master

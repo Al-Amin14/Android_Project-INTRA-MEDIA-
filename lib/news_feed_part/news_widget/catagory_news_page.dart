@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:efbc1b24546fed92be066ee2aa6395f5979b70b4d5f27f8440163753aff96e57
-size 3200
-=======
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
@@ -88,4 +83,3 @@ class _catagory_news_pagesState extends State<catagory_news_pages> {
     );
   }
 }
->>>>>>> master

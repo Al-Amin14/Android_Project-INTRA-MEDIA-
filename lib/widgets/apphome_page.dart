@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:e36882797bbe973b6719c6a4a292c31618d09d6df2075bd539068106f4f24509
-size 2613
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
@@ -79,4 +74,3 @@ class Myapp_home_page extends StatelessWidget {
     );
   }
 }
->>>>>>> master

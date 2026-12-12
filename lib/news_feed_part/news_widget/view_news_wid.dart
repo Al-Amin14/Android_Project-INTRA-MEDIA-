@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:ac645a42957c9158d3c95b38b6c8f9d56f19670312a112c729459d03c6d0c13b
-size 11311
-=======
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
@@ -216,4 +211,3 @@ class _News_view_model_widState extends State<News_view_model_wid> {
     );
   }
 }
->>>>>>> master

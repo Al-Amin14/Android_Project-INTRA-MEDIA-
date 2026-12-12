@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:8d1c268403bd765da66605ccbce94867e7b56fd5f9bfab032074d4d5fbb0d221
-size 12987
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -332,4 +327,3 @@ class _MyprofileState extends State<Myprofile> {
     });
   }
 }
->>>>>>> master

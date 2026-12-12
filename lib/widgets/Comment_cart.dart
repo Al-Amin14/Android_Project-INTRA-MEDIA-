@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:e6ea5bedddc8cdf3554f3beb8361993a45327e333985d9dbfff9ddb78598112b
-size 2024
-=======
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:intra_media/Utils/Colors.dart';
@@ -66,4 +61,3 @@ class _Comment_card_for_commentsState extends State<Comment_card_for_comments> {
     );
   }
 }
->>>>>>> master

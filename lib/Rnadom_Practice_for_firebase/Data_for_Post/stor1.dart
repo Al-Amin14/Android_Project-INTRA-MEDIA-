@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:b5a8b5f52855e60683adc9024026e7a03dffd302948f13bd3a01b4a4f69efd96
-size 1475
-=======
 import 'dart:typed_data';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -50,4 +45,3 @@ class Storing1 {
     return "sdsd";
   }
 }
->>>>>>> master

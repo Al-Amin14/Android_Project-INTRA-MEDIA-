@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:07191c81e035ab977ad63144e3124bae0e35b40eccecfbd3e89b3bab565b9bea
-size 3267
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -116,4 +111,3 @@ class _Home_page_ScreenState extends State<Home_page_Screen> {
     );
   }
 }
->>>>>>> master

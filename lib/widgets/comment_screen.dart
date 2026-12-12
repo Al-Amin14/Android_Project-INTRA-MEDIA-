@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:89256d67f94e01af380ec08d8fc344f8202e205161718a1f753c4f9327f863ba
-size 4048
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:intra_media/Utils/Colors.dart';
@@ -117,4 +112,3 @@ class _Comments_ScreenState extends State<Comments_Screen> {
     );
   }
 }
->>>>>>> master

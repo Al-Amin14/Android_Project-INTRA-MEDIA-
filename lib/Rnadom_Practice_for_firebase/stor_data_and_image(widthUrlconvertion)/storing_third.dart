@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:3ceccdb1f42394584fce29afca21343bf315339c4ac88b55f1315e052ed3b7dd
-size 1762
-=======
 import 'dart:typed_data';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -63,4 +58,3 @@ class _storing_thirdState extends State<storing_third> {
     );
   }
 }
->>>>>>> master

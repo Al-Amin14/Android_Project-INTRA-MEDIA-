@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:2ac7257dc4489514e35304ffaebe0b69bdc08b55dd55665c766740d71499dcec
-size 3008
-=======
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -87,4 +82,3 @@ class Profile_Post extends StatelessWidget {
     );
   }
 }
->>>>>>> master

@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:7677d7caef7116ebcf95d66ab4051d6fbac48493df8f8b58d9399da20aebb75d
-size 8321
-=======
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:intra_media/Utils/utils.dart';
@@ -197,4 +192,3 @@ class _Longin_screenState extends State<Longin_screen> {
     );
   }
 }
->>>>>>> master

@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-version https://git-lfs.github.com/spec/v1
-oid sha256:2bcd7c3c53f127befaf88886e4c9b607c96cef5b9c422c86b3271d23edde77d0
-size 1532
-=======
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
@@ -56,4 +51,3 @@ class _MyHomePageState extends State<MyHomePage> {
     return Splash_Screen();
   }
 }
->>>>>>> master
