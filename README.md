@@ -88,12 +88,12 @@ flutter pub get
    ```
    This regenerates `lib/firebase_options.dart` and `android/app/google-services.json`.
 
-### NewsAPI key
+### Run with your NewsAPI key
 
-Set your NewsAPI key in `lib/news_feed_part/fetching_from_api/fetching_data.dart`.
-
-### Run
+The key is passed at build time, so it's never stored in the code:
 
 ```bash
-flutter run
+flutter run --dart-define=NEWS_API_KEY=your_newsapi_key
 ```
+
+Use the same flag with `flutter build apk` for a release build.
